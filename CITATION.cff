@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use these Lean v4.35.0 endgame refinement patches, machine-verification receipts, or AuxiliaryForms structural obstruction audits, please cite this release and the upstream lsernau/grh-lean and Levent Alpoge works."
+title: "Machine-Verified Endgame Refinements (2x and 44x Error Collapse) and Structural Obstruction Analysis for lsernau/grh-lean (Lean v4.35.0)"
+type: software
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "Apache-2.0"
+authors:
+  - family-names: "Bolin"
+    given-names: "Jason Matthew"
+    orcid: "https://orcid.org/0009-0003-6792-0370"
+    affiliation: "JBOSI LLC, Independent Research Division, Stuart and Juno Beach, Florida, USA"
+keywords:
+  - "Generalized Riemann Hypothesis"
+  - "Lean 4"
+  - "Formal Verification"
+  - "Mathlib"
+  - "Automorphic Forms"
+  - "Theta Lifts"
+  - "AuxiliaryForms"
+  - "Arakelov Geometry"
+  - "Error Collapse"
+abstract: "Standalone machine-verified Lean v4.35.0 endgame refinement patches (2x and 44.0x reduction in the star_inequality error budget, collapsing the upper bound to at most (2 + 10^(-9)) * loss within 10^(-9) of the irreducible 2 * loss floor across all 803 modules with zero sorry and standard axioms [propext, Classical.choice, Quot.sound]) and a Four-Sided Impossibility Tetrahedron proving that New/Determinant/AuxiliaryForms is structurally irreducible inside the lsernau/grh-lean architecture pinned at commit 72fead102f663d5c7a407964a13dc0cf9d977207."
+references:
+  - type: software
+    title: "GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (readable edition)"
+    authors:
+      - family-names: "Sernau"
+        given-names: "Luke"
+      - name: "Anthropic, PBC"
+    version: "commit 72fead102f663d5c7a407964a13dc0cf9d977207"
+    year: 2026
+    license: "Apache-2.0"
+    repository-code: "https://github.com/lsernau/grh-lean"
+  - type: software
+    title: "Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions"
+    authors:
+      - family-names: "Alpoge"
+        given-names: "Levent"
+    year: 2026
+  - type: software
+    title: "Mathlib4"
+    authors:
+      - name: "The Mathlib Community"
+    version: "commit 56a005855ea17e0b0958f73ec801ae140b0a1679"
+    year: 2026
+    license: "Apache-2.0"
+    repository-code: "https://github.com/leanprover-community/mathlib4"

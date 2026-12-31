@@ -1,0 +1,51 @@
+GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (readable edition)
+Copyright 2026 Anthropic, PBC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a rewriting of Levent Alpöge's Lean proof (see README.md). src/Statements.lean and the names and
+types of the five theorems in src/Main.lean are taken from that proof unchanged; lakefile.toml is adapted from it.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+mhuisi).
+
+Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+(copyright the Mathlib authors, Apache License, Version 2.0).
+See ATTRIBUTION.md.
+
+================================================================================
+MODIFICATION AND AUDIT NOTICE
+================================================================================
+
+Copyright 2026 Jason Matthew Bolin (ORCID: 0009-0003-6792-0370; JBOSI LLC, Independent Research Division, Stuart and Juno Beach, Florida, USA).
+
+This standalone release package (v1.0.0, December 30, 2026) distributes independent audit reports, verification scripts, kernel-verification receipts, a technical preprint, and two derivative Apache-2.0 unified diff patches targeting lsernau/grh-lean (readable edition, pinned at commit 72fead102f663d5c7a407964a13dc0cf9d977207, Mathlib commit 56a005855ea17e0b0958f73ec801ae140b0a1679):
+
+1. patches/Track8_Experimental_Endgame.patch (2 modified files, +57 insertions / -26 deletions):
+   - grh/src/New/Determinant/Twist/LongForms.lean
+   - grh/src/New/Reduction/MainInequality.lean
+
+2. patches/Track5_Regime2_44x.patch (11 modified files, +353 insertions / -218 deletions):
+   - grh/src/New/Determinant/AuxiliaryForms/PathData.lean
+   - grh/src/New/Determinant/AuxiliaryForms/GridFirstColumns.lean
+   - grh/src/New/Determinant/AuxiliaryForms/Turns.lean
+   - grh/src/New/Determinant/AuxiliaryForms/RegularParameters.lean
+   - grh/src/New/Determinant/AuxiliaryForms/DeepLevelVanishing.lean
+   - grh/src/New/Determinant/AuxiliaryForms/LastPath.lean
+   - grh/src/New/Determinant/AuxiliaryForms/SpanningForms.lean
+   - grh/src/New/Spanning/SecondMoment/SpanningTheorem.lean
+   - grh/src/New/Reduction/ShortAndEnough.lean
+   - grh/src/New/Determinant/Twist/LongForms.lean
+   - grh/src/New/Reduction/MainInequality.lean
+
+All modifications are licensed under the Apache License, Version 2.0 (see LICENSE). Neither patch alters src/Statements.lean, src/Main.lean, src/New/Main.lean, src/New/Reduction/OneSidedBound.lean, or the public statement of New.star_inequality.
+
+AI-Assisted Engineering Disclosure:
+Audit orchestration, source-code cross-auditing, obstruction derivation, and Lean patch drafting were performed by Jason Matthew Bolin with AI assistance (Google Gemini and Antigravity agent orchestration). Every mathematical claim tagged [MACHINE-VERIFIED IN LEAN v4.35.0] was independently compiled and type-checked by the deterministic Lean v4.35.0 kernel (commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc) across all 803 modules with zero sorry declarations, zero new axioms, and verified standard axioms [propext, Classical.choice, Quot.sound].
+
+Non-Authorship of Underlying Proof:
+This work does not claim original authorship of the underlying proof of the Generalized Riemann Hypothesis or the Riemann Hypothesis, nor does it substitute for human peer review of the upstream mathematical definitions and proof architecture.
